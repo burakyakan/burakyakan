@@ -20,4 +20,4 @@ I'm a 3rd-year Computer Engineering student at Yaşar University in İzmir, Tür
 
 ## 🤝 Let's Connect
 
-**[yakan.dev](https://yakan.dev)** · **[LinkedIn](https://linkedin.com/in/burakyakan)** · **[burak@yakan.dev](mailto:burak@yakan.dev)**
+**[yakan.dev](https://yakan.dev)** • **[LinkedIn](https://linkedin.com/in/burakyakan)** • **[burak@yakan.dev](mailto:burak@yakan.dev)**
